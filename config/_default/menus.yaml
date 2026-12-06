@@ -16,9 +16,12 @@ main:
   - name: Posts
     url: '#posts'
     weight: 40
-  - name: Projects
-    url: '#projects'
-    weight: 50
+  # Commented out: the Projects widget is disabled in content/home/projects.md,
+  # so "#projects" does not exist on the homepage and the link went nowhere.
+  # Re-enable both together if you want the section back.
+  # - name: Projects
+  #   url: '#projects'
+  #   weight: 50
   - name: Contact
     url: '#contact'
     weight: 60
