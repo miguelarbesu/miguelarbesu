@@ -26,6 +26,18 @@
   to = "/index.xml"
   status = 301
 
+# The Tir paper was published in 2024 (Communications Biology), so its page moved
+# from the preprint-era slug. Keep old links working.
+[[redirects]]
+  from = "/publication/2021-vieira"
+  to = "/publication/2024-vieira/"
+  status = 301
+
+[[redirects]]
+  from = "/publication/2021-vieira/*"
+  to = "/publication/2024-vieira/:splat"
+  status = 301
+
 # Long-lived caching for fingerprinted build assets.
 # Wowchemy emits content-hashed filenames (e.g. /css/wowchemy.<md5>.css), so these
 # are safe to cache "forever"; Netlify's default (max-age=0, must-revalidate)
