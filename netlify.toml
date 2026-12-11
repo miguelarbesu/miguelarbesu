@@ -40,6 +40,14 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
+# Self-hosted webfonts: content never changes under a given filename, so cache
+# them like the other fingerprinted assets. (They are referenced from the
+# fingerprinted /css/local-fonts.*.css, which carries the cache-busting hash.)
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
 # Fonts and media: not content-hashed in the URL, so cache for a month rather than a year.
 [[headers]]
   for = "/webfonts/*"
