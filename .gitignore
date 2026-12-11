@@ -9,3 +9,6 @@ node_modules/
 
 # Hugo build lock
 .hugo_build.lock
+
+# local verification builds
+verify-out/

@@ -68,7 +68,9 @@ features:
       - latex
       - bash
   math: 
-    enable: true
+    # Site-wide off: MathJax is ~1 MB from a CDN and only a handful of posts use
+    # LaTeX. Those posts opt in with `math: true` in their front matter.
+    enable: false
   diagram: 
     enable: true
   privacy_pack:

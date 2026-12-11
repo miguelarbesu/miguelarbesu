@@ -20,6 +20,12 @@
   [plugins.inputs]
     debug = true
 
+# Feed readers and tools commonly guess /feed.xml; Hugo emits /index.xml.
+[[redirects]]
+  from = "/feed.xml"
+  to = "/index.xml"
+  status = 301
+
 # Long-lived caching for fingerprinted build assets.
 # Wowchemy emits content-hashed filenames (e.g. /css/wowchemy.<md5>.css), so these
 # are safe to cache "forever"; Netlify's default (max-age=0, must-revalidate)
