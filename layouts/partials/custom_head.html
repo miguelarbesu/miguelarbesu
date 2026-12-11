@@ -1,0 +1,11 @@
+{{/* Self-hosted webfonts.
+     Replaces the Google Fonts request (fonts.googleapis.com / fonts.gstatic.com) that the
+     theme emits when appearance.font is a Google family. appearance.font is now "native"
+     and the families the theme's CSS asks for (Montserrat, Roboto, Roboto Mono) are served
+     from our own origin via assets/css/local-fonts.css + static/fonts/*.woff2.
+     Fingerprinted so a change to the stylesheet invalidates the cache correctly. */}}
+{{ $fonts := resources.Get "css/local-fonts.css" }}
+{{ if $fonts }}
+  {{ $fonts = $fonts | minify | fingerprint }}
+  <link rel="stylesheet" href="{{ $fonts.RelPermalink }}" integrity="{{ $fonts.Data.Integrity }}" crossorigin="anonymous">
+{{ end }}
