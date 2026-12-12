@@ -12,3 +12,5 @@ node_modules/
 
 # local verification builds
 verify-out/
+_vendor/
+verify/
